@@ -1,0 +1,5 @@
+/wavemap
+/bin/
+*.png
+*.test
+*.out
